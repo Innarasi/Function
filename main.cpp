@@ -2,7 +2,7 @@
 
 using namespace std;
 
-float CalculateAreaCircle(float rad1,float rad2,float PI); //prototye
+float CalculateAreaCircle(float rad1,float rad2,float PI); //prototype
 float CalculateAreaTriangle(float length,float width);
 void DispArea();
 
@@ -21,7 +21,7 @@ int main()
     return 0;
 }
 
-float CalculateAreaCircle(float rad1,float rad2,float PI) //function wih parameters
+float CalculateAreaCircle(float rad1,float rad2,float PI) //function with parameters
 {
     float Area;
 
